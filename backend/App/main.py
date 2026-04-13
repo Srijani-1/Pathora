@@ -2,14 +2,12 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from dotenv import load_dotenv
 import os
-from fastapi import FastAPI
-from App.routers import analyzer_resume
 
-app = FastAPI()
-
-app.include_router(analyzer_resume.router)
+# 1. Load environment variables first
 load_dotenv()
 
+# 2. Import Database and Routers
+# Note: Ensure these imports match your actual folder structure
 from .database import engine, Base
 from . import models
 from .routers import (
@@ -23,14 +21,16 @@ from .routers import (
     project,
     resource,
     ai,
+    analyzer_resume  # Moved inside this group for neatness
 )
 
-# Create tables
+# 3. Initialize Database Tables
 Base.metadata.create_all(bind=engine)
 
+# 4. Initialize FastAPI (ONLY ONCE)
 app = FastAPI(title="Pathora API")
 
-# CORS
+# 5. Configure CORS
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -46,7 +46,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Routers
+# 6. Include ALL Routers
 app.include_router(login.router)
 app.include_router(register.router)
 app.include_router(profile.router)
@@ -57,6 +57,7 @@ app.include_router(lesson.router)
 app.include_router(project.router)
 app.include_router(resource.router)
 app.include_router(ai.router)
+app.include_router(analyzer_resume.router) # Now attached to the correct app instance
 
 @app.get("/")
 def root():
