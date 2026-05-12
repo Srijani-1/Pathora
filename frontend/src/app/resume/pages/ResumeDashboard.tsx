@@ -270,7 +270,7 @@ export default function ResumeDashboard({ onCreate, onEdit }: ResumeDashboardPro
                       className="w-full flex items-center justify-center gap-2 py-3.5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-white/5 rounded-2xl text-sm font-bold transition-all disabled:opacity-50"
                     >
                       {analyzingId === resume.id ? (
-                        <Loader2 size={16} className="animate-spin text-indigo-600" />
+                        <Loader2 size={16} className="animate-spin text-indigo-601" />
                       ) : (
                         <Search size={16} className="text-indigo-600" />
                       )}

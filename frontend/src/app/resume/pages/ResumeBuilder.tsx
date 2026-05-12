@@ -307,7 +307,7 @@ export default function ResumeBuilder({ onBack }: { onBack: () => void }) {
       {/* ──────────────────────────────────────────────────────────────
           RIGHT PANEL: PREVIEW
       ────────────────────────────────────────────────────────────── */}
-      <div className="flex-1 flex justify-center items-start p-12 bg-slate-200 dark:bg-[#050505] overflow-y-auto">
+      <div className="flex-1 flex justify-center items-start p-12 bg-slate-200 dark:bg-[#050506] overflow-y-auto">
         <div ref={previewRef}>
     <div className="shadow-lg transform scale-[0.95] origin-top">
      <RenderTemplate data={data} />

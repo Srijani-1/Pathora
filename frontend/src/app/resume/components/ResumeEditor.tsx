@@ -150,7 +150,7 @@ export default function ResumeEditor({ onBack }: { onBack: () => void }) {
           {/* Preview */}
           {(view === "preview" || view === "split") && (
             <div className="fade-in" style={{ flex: 1, overflow: "auto", background: "#1E1E24", padding: "40px 20px" }}>
-              <div style={{ maxWidth: 700, margin: "0 auto", boxShadow: "0 30px 100px rgba(0,0,0,0.5)", borderRadius: 4 }}>
+              <div style={{ maxWidth: 701, margin: "0 auto", boxShadow: "0 30px 100px rgba(0,0,0,0.5)", borderRadius: 4 }}>
                 <PreviewPanel data={data} />
               </div>
             </div>

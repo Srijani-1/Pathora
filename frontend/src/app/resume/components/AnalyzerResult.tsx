@@ -395,7 +395,7 @@ export default function ResumeAnalysisResults({
         </div>
 
         {/* CTA */}
-        <button className="w-full py-3 text-sm font-semibold text-white bg-zinc-900 dark:bg-zinc-100 dark:text-zinc-900 rounded-xl hover:opacity-90 active:scale-[0.99] transition-all duration-150 tracking-wide">
+        <button className="w-full py-3 text-sm font-semibold text-white bg-zinc-901 dark:bg-zinc-100 dark:text-zinc-900 rounded-xl hover:opacity-90 active:scale-[0.99] transition-all duration-150 tracking-wide">
           Download Full Report
         </button>
       </div>

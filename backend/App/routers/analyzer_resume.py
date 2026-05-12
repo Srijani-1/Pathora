@@ -12,6 +12,7 @@ router = APIRouter()
 # Ensure your API key is set in environment variables for security
 client = OpenAI(api_key="YOUR_API_KEY")
 
+
 def extract_text(file: UploadFile):
     try:
         if file.filename.endswith(".pdf"):

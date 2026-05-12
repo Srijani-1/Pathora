@@ -159,6 +159,7 @@ export default function App() {
         currentGoal={"Your Learning Goal"}
         userName={userName}
       >
+        
         {currentView === "dashboard" && (
           <DashboardView userProgress={userProgress} currentSkills={skills} onNavigate={handleNavigate} />
         )}

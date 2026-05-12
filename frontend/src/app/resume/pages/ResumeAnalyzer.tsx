@@ -38,7 +38,8 @@ export default function ResumeAnalyzer() {
       const result = await res.json();
       console.log("AI Results Received:", result);
       setData(result);
-    } catch (err: any) {
+    } 
+      catch (err: any) {
       console.error(err);
       setError(err.message || "Something went wrong.");
     } finally {
